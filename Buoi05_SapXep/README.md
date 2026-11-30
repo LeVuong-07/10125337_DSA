@@ -75,7 +75,7 @@ hàm sortArray(nums):
 
 Ghép lại ta được: `[1, 3, 4, 5, 10]`
 
-## 6. Code chạy được (C#)
+## 6. Mã chương trình (C#)
 
 ```csharp
 using System;
