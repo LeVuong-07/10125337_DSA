@@ -1,3 +1,7 @@
+# Buổi 05 - Sắp xếp mảng(Heap Sort)
+## Họ và tên: Lê Trọng Vượng
+## Lớp: 10125O.1
+## MSSV: 10125337
 # Bài 912. Sort an Array (LeetCode)
 
 ## 1. Input / Output
