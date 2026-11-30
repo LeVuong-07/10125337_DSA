@@ -10,7 +10,7 @@ Ví dụ: `[5,2,3,1]` → `[1,2,3,5]`
 
 ## 2. Xác định giải thuật
 
-Đề yêu cầu O(n log n) nên các cách đơn giản như chọn, nổi bọt, chèn (đều O(n²)) không dùng được. Trong các cách O(n log n) mình chọn **Quick Sort** (sắp xếp nhanh) vì:
+Đề yêu cầu O(n log n) nên các cách đơn giản như chọn, nổi bọt, chèn (đều O(n²)) không dùng được. Trong các cách O(n log n) em chọn **Quick Sort** (sắp xếp nhanh) vì:
 
 - Code ngắn nhất, dễ viết nhất, không cần mảng phụ.
 - Ý tưởng dễ hình dung: chọn một số làm mốc, bên trái toàn số nhỏ, bên phải toàn số lớn, rồi làm tiếp cho từng bên.
@@ -132,15 +132,12 @@ public class Program
 }
 ```
 
-Chạy thử: tạo project console (`dotnet new console`), dán code vào `Program.cs`, rồi `dotnet run`.
 
 Kết quả:
 ```
 Mảng trước khi sắp xếp: 4 10 3 5 1
 Mảng sau khi sắp xếp: 1 3 4 5 10
 ```
-Khi nộp lên LeetCode chỉ cần dán class `Solution`, bỏ class `Program`.
-
 ## 7. Độ phức tạp
 
 - Thời gian: trung bình O(n log n). Trường hợp rất xấu (chọn mốc toàn trúng số nhỏ nhất hoặc lớn nhất) là O(n²), nhưng chọn mốc ở giữa thì hiếm khi gặp.
